@@ -1,18 +1,15 @@
-# Lógica em Python para iniciantes
+# Lógica em Python
 
-Material em português para aprender lógica programando, sem decorar código.
+Muito aluno trava não porque não sabe Python, mas porque tenta escrever o código antes de entender o que o programa precisa fazer. Este repositório tenta inverter essa ordem.
 
-## Como usar
-1. Leia o enunciado no arquivo do exercício.
-2. Tente resolver antes de olhar a solução.
-3. Rode os testes com `python -m unittest discover -s testes`.
+Os exercícios são curtos: média, maior número, vogais, fatorial e busca em lista. A ideia é resolver no papel ou explicar em voz alta antes de abrir a solução.
 
-## Conteúdo inicial
-- Média e aprovação
-- Maior número de uma lista
-- Contagem de vogais
-- Fatorial
-- Busca linear
+Para rodar os testes:
 
-## Para professores
-Cada exercício pode virar atividade curta, desafio de aula ou avaliação formativa. Peça aos alunos que expliquem a lógica antes de mostrar o código.
+```bash
+python -m unittest discover -s testes
+```
+
+Na pasta `detetive-logica` tem um jogo de eliminação de suspeitos. Ele serve para trabalhar condições sem transformar a aula numa lista de comandos decorados.
+
+Ainda vou acrescentar exercícios a partir das dúvidas que aparecem em sala.
